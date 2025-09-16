@@ -1,0 +1,116 @@
+{
+  "timestamp": "2025-09-15T16:22:53.197439",
+  "tests": [
+    {
+      "test": "Directory Structure",
+      "status": "PASS",
+      "message": "All required files present",
+      "details": {},
+      "timestamp": "2025-09-15T16:22:53.198438"
+    },
+    {
+      "test": "Language Files",
+      "status": "PASS",
+      "message": "Found 7169 language files",
+      "details": {},
+      "timestamp": "2025-09-15T16:22:53.208432"
+    },
+    {
+      "test": "Config - Total Languages",
+      "status": "PASS",
+      "message": "Correct total languages: 7168",
+      "details": {},
+      "timestamp": "2025-09-15T16:22:53.208432"
+    },
+    {
+      "test": "Config - Settings",
+      "status": "PASS",
+      "message": "All required settings present",
+      "details": {},
+      "timestamp": "2025-09-15T16:22:53.208432"
+    },
+    {
+      "test": "Language Manager - Load",
+      "status": "PASS",
+      "message": "Successfully loaded English language",
+      "details": {},
+      "timestamp": "2025-09-15T16:22:53.208432"
+    },
+    {
+      "test": "Language Detection",
+      "status": "PASS",
+      "message": "Detected language: nl",
+      "details": {},
+      "timestamp": "2025-09-15T16:22:54.302642"
+    },
+    {
+      "test": "Message Retrieval",
+      "status": "PASS",
+      "message": "Successfully retrieved welcome message",
+      "details": {},
+      "timestamp": "2025-09-15T16:22:54.302642"
+    },
+    {
+      "test": "Language Statistics",
+      "status": "PASS",
+      "message": "Found 7168 languages",
+      "details": {},
+      "timestamp": "2025-09-15T16:22:55.834731"
+    },
+    {
+      "test": "Language Validation",
+      "status": "PASS",
+      "message": "English language file is valid",
+      "details": {},
+      "timestamp": "2025-09-15T16:22:55.834731"
+    },
+    {
+      "test": "Popular Languages",
+      "status": "PASS",
+      "message": "Found 5 popular languages",
+      "details": {},
+      "timestamp": "2025-09-15T16:22:55.835730"
+    },
+    {
+      "test": "Translation Service",
+      "status": "PASS",
+      "message": "Translated 'Hello' to 'Hola'",
+      "details": {},
+      "timestamp": "2025-09-15T16:22:56.444287"
+    },
+    {
+      "test": "Supported Languages",
+      "status": "PASS",
+      "message": "Found 103 supported languages",
+      "details": {},
+      "timestamp": "2025-09-15T16:22:56.444287"
+    },
+    {
+      "test": "Sample Language Files",
+      "status": "PASS",
+      "message": "All 8 sample languages valid",
+      "details": {},
+      "timestamp": "2025-09-15T16:22:56.452278"
+    },
+    {
+      "test": "File Permissions",
+      "status": "PASS",
+      "message": "Write permissions OK",
+      "details": {},
+      "timestamp": "2025-09-15T16:22:56.453272"
+    },
+    {
+      "test": "Directory Access",
+      "status": "PASS",
+      "message": "Can access languages directory (7169 files)",
+      "details": {},
+      "timestamp": "2025-09-15T16:22:56.467267"
+    }
+  ],
+  "summary": {
+    "total": 15,
+    "passed": 15,
+    "failed": 0,
+    "warnings": 0
+  }
+}
